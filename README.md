@@ -18,4 +18,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0274-h-index](https://github.com/code-yashkumar/DSA.cpp/tree/master/0274-h-index) |
+## Two Pointers
+|  |
+| ------- |
+| [3983-subsequence-after-one-replacement](https://github.com/code-yashkumar/DSA.cpp/tree/master/3983-subsequence-after-one-replacement) |
+## String
+|  |
+| ------- |
+| [3983-subsequence-after-one-replacement](https://github.com/code-yashkumar/DSA.cpp/tree/master/3983-subsequence-after-one-replacement) |
 <!---LeetCode Topics End-->
